@@ -922,15 +922,4 @@ end)
 
 -- Make sure the current character gets the football movement listeners too.
 -- This also handles the case where the GUI starts after the character already exists.
-task.spawn(function()
-    local character = player.Character or player.CharacterAdded:Wait()
-    character:WaitForChild("Humanoid")
-    character:WaitForChild("HumanoidRootPart")
-    task.wait()
-    connectJumpBoost()
-    connectAngle()
-end)
 
-print("[Jy Test Hub] loaded - press " .. TOGGLE_KEY.Name .. " to toggle")
-
-print("[JyHub] loaded — press " .. TOGGLE_KEY.Name .. " to toggle the GUI")
