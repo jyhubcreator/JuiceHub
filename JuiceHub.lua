@@ -21,10 +21,7 @@ local player = Players.LocalPlayer
 local TOGGLE_KEY = Enum.KeyCode.RightBracket
 
 local DEFAULT_WALK = 16
-local DEFAULT_JUMP = 50
-local DEFAULT_PULL = 2
-local DEFAULT_STICKY = 2
-local DEFAULT_LAUNCH = 50
+
 
 local DEFAULT_FOOTBALL_SIZE = 5
 local DEFAULT_JUMP_BOOST = 0
